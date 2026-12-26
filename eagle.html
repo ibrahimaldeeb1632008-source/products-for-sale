@@ -15,6 +15,7 @@
   h1 span { color:var(--accent); }
   h2 { font-size:20px; margin:40px 0 12px; color:var(--accent); }
   p { margin:0 0 12px; }
+  .subtitle { color:var(--accent,var(--gold,#d4af37)); font-size:17px; letter-spacing:.02em; margin:0 0 10px; font-weight:600; }
   .lede { color:var(--muted); max-width:62ch; }
   .price { display:inline-block; background:var(--panel); border:1px solid var(--accent); color:var(--accent); font-weight:700; padding:8px 14px; border-radius:999px; }
   .gallery { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:14px; margin:18px 0 0; }
@@ -31,7 +32,8 @@
 <div class="wrap">
   <header>
     <div>
-      <h1>النسر العظيم <span>— Arabic AI Telegram Bot</span></h1>
+      <h1>النسر العظيم</h1>
+      <p class="subtitle">Arabic AI Telegram Bot</p>
       <p class="lede">An Arabic AI Telegram bot for chat and image answers, with a personal installable web app (PWA) built into the same Cloudflare Worker.</p>
     </div>
     <div class="price">US$10,000 · full sale</div>
